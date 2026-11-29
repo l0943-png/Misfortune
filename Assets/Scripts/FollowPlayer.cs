@@ -17,11 +17,10 @@ public class FollowPlayer : MonoBehaviour
     State current_state = State.Idle;
 
     GraczStaty graczStaty;
-    public GameObject player;
 
     private void Start()
     {
-        graczStaty = player.GetComponent<GraczStaty>();
+        graczStaty = target.GetComponent<GraczStaty>();
     }
 
     // Update is called once per frame
