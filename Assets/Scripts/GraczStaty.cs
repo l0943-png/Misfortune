@@ -2,6 +2,7 @@ using Unity.VisualScripting;
 using UnityEngine;
 using TMPro;
 using UnityEngine.UI;
+using System;
 public class GraczStaty : MonoBehaviour
 {
     [SerializeField, Range(0f, 100f)]

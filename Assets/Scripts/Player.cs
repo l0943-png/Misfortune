@@ -28,6 +28,7 @@ public class Player : MonoBehaviour
     public float attackCooldownTime = 1f;
     float timeOdAttack = 0f;
     private GraczStaty staty;
+    public bool is_frozen;
 
     void Start()
     {
@@ -38,6 +39,7 @@ public class Player : MonoBehaviour
     void Update()
     {
         isGrounded = Physics2D.OverlapBox(groundCheckPoint.position, groundCheckSize, 0f, groundLayer) != null;
+        if (is_frozen) { return; }
         if (Mouse.current.leftButton.isPressed && timeOdAttack > attackCooldownTime)
         {
             timeOdAttack = 0;
@@ -92,6 +94,7 @@ public class Player : MonoBehaviour
     void FixedUpdate()
     {
         timeOdAttack += Time.fixedDeltaTime;
+        if (is_frozen) { return; }
 
         if (rigidbody.linearVelocity.x > 0)
         {
