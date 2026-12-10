@@ -14,7 +14,10 @@ public class PrzeciwnikStaty : MonoBehaviour
         //energiatekst.SetText(Mathf.Floor(Energia) + "/100");
         //fillenergia.fillAmount = Energia / 100;
         //fillstres.fillAmount = Stres / 100;
+<<<<<<< HEAD
         //Debug.Log(Zycie / 100f);
+=======
+>>>>>>> aba059a06fe49de563abafd2f05e897b18c148bc
         fillZycie.transform.localScale = new Vector3(Zycie / 100f * bgZycie.transform.localScale.x, fillZycie.transform.localScale.y, 0f);
     }
 
