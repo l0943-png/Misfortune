@@ -335,6 +335,7 @@ MonoBehaviour:
   meeleAttackPoint: {fileID: 2900114662355967488}
   attackRadius: 2
   attackCooldownTime: 1
+  is_frozen: 0
 --- !u!114 &8744485301736691022
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -352,6 +353,7 @@ MonoBehaviour:
   energiatekst: {fileID: 1070181981225804255}
   fillenergia: {fileID: 6800691233285313098}
   fillstres: {fileID: 139655028984355511}
+  smierc_menu_prefab: {fileID: 8807332525875487159, guid: 6b35e662a8e37b611863a65f72497fc0, type: 3}
 --- !u!1 &4100600300611578659
 GameObject:
   m_ObjectHideFlags: 0
